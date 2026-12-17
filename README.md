@@ -6,13 +6,13 @@ Os exemplos demonstram como identificar uma pessoa pela leitura da palma da mão
 
 ## Exemplos disponíveis
 
-⭐️ [**Flutter**](./flutter/)
+⭐️ **Flutter**
 
-⭐️ [**React Native**](./react-native/) 
+⭐️ **React Native**
 
-⭐️ [**Java**](./java/)
+⭐️ **Java**
 
-⭐️ [**Kotlin**](./kotlin/)
+⭐️ **Kotlin**
 
 ## Antes de começar
 
